@@ -46,7 +46,14 @@ export default function Hero() {
             transition={{ duration: 0.8, delay: 0.6 }}
           >
             <a href="#contact" className="btn btn-primary">Start Your Project →</a>
-            <a href="#services" className="btn btn-ghost">Explore Services</a>
+            <a
+              href="https://wa.me/917717655637?text=Hi%20DarkStack!%20I%20want%20to%20discuss%20a%20project."
+              target="_blank"
+              rel="noopener noreferrer"
+              className="btn btn-wa"
+            >
+              💬 WhatsApp Us
+            </a>
           </motion.div>
         </div>
 

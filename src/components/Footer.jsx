@@ -40,8 +40,9 @@ export default function Footer() {
             <h4>Get In Touch</h4>
             <ul>
               <li><a href="mailto:hello@darkstack.agency">hello@darkstack.agency</a></li>
-              <li><a href="#contact">+91 98xxx xxxxx</a></li>
-              <li><a href="#contact">Punjab, India</a></li>
+              <li><a href="tel:+917717655637">+91 77176 55637</a></li>
+              <li><a href="https://wa.me/917717655637" target="_blank" rel="noopener noreferrer">WhatsApp Us 💬</a></li>
+              <li><a href="#contact">India · Worldwide</a></li>
             </ul>
           </div>
         </div>
